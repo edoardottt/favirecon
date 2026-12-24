@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/edoardottt/golazy v0.1.4
-	github.com/projectdiscovery/gologger v1.1.78
 	github.com/projectdiscovery/goflags v0.2.5
+	github.com/projectdiscovery/gologger v1.1.79
 	github.com/projectdiscovery/mapcidr v1.1.97
 	github.com/projectdiscovery/utils v0.12.1
 	github.com/stretchr/testify v1.12.1
